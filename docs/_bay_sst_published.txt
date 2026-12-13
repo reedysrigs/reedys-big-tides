@@ -1,5 +1,5 @@
-checked 2026-12-12T20:43:23Z  run 49023794490
+checked 2026-12-13T20:43:14Z  run 49161236761
   bay-sst.json           200  2569 bytes
-  bay-sst.png            200  624196 bytes
+  bay-sst.png            200  0 bytes
   bay-sst-delta.json     200  357 bytes
   bay-sst-delta.png      200  488847 bytes
