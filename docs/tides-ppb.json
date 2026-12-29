@@ -1,21 +1,8 @@
 {
   "source": "WorldTides API",
   "timezone": "Australia/Melbourne",
-  "generated_on": "2026-12-29",
+  "generated_on": "2026-12-30",
   "top10": [
-    {
-      "date": "2026-12-29",
-      "moves": [
-        {
-          "low_time": "0123",
-          "low_m": 0.21,
-          "high_time": "0755",
-          "high_m": 0.96,
-          "move_m": 0.74
-        }
-      ],
-      "max_move_m": 0.74
-    },
     {
       "date": "2027-01-24",
       "moves": [
@@ -127,6 +114,19 @@
           "low_time": "2233",
           "low_m": 0.21,
           "high_time": "0537",
+          "high_m": 0.91,
+          "move_m": 0.69
+        }
+      ],
+      "max_move_m": 0.69
+    },
+    {
+      "date": "2027-01-09",
+      "moves": [
+        {
+          "low_time": "2320",
+          "low_m": 0.22,
+          "high_time": "0614",
           "high_m": 0.91,
           "move_m": 0.69
         }
