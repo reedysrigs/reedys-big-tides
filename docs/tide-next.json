@@ -1,32 +1,12 @@
 {
   "timezone": "Australia/Melbourne",
-  "generated_on": "2027-01-01",
-  "generated_at": "2027-01-01T06:19:07.155680+11:00",
+  "generated_on": "2027-01-02",
+  "generated_at": "2027-01-02T06:19:01.781312+11:00",
   "station": "Western Port (Stony Point)",
   "datum_offset_m": 0.0,
   "extremes": [
     {
-      "date": "2026-12-24T06:33:11+11:00",
-      "height": 1.46,
-      "type": "Low"
-    },
-    {
-      "date": "2026-12-24T12:21:01+11:00",
-      "height": 2.42,
-      "type": "High"
-    },
-    {
-      "date": "2026-12-24T18:36:06+11:00",
-      "height": 0.39,
-      "type": "Low"
-    },
-    {
-      "date": "2026-12-25T02:13:29+11:00",
-      "height": 2.95,
-      "type": "High"
-    },
-    {
-      "date": "2026-12-25T07:45:34+11:00",
+      "date": "2026-12-25T07:45:35+11:00",
       "height": 1.36,
       "type": "Low"
     },
@@ -429,14 +409,34 @@
       "date": "2027-01-14T23:43:05+11:00",
       "height": 0.8,
       "type": "Low"
+    },
+    {
+      "date": "2027-01-15T06:20:27+11:00",
+      "height": 2.83,
+      "type": "High"
+    },
+    {
+      "date": "2027-01-15T12:16:21+11:00",
+      "height": 0.72,
+      "type": "Low"
+    },
+    {
+      "date": "2027-01-15T18:49:37+11:00",
+      "height": 2.6,
+      "type": "High"
+    },
+    {
+      "date": "2027-01-16T00:21:23+11:00",
+      "height": 0.88,
+      "type": "Low"
     }
   ],
   "wp": {
-    "nextHighISO": "2027-01-01T07:45:33+11:00",
-    "nextLowISO": "2027-01-01T13:41:38+11:00",
-    "nextHigh_m": 2.87,
-    "nextLow_m": 0.5,
-    "range_m": 2.37
+    "nextHighISO": "2027-01-02T08:21:55+11:00",
+    "nextLowISO": "2027-01-02T14:23:23+11:00",
+    "nextHigh_m": 2.74,
+    "nextLow_m": 0.51,
+    "range_m": 2.24
   },
   "ppb": null,
   "source_wp": "WorldTides API",
