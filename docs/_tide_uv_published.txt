@@ -1,6 +1,6 @@
-checked 2027-01-02T20:13:04Z  run 53351727274
+checked 2027-01-02T21:12:01Z  run 53358742701
 
-  https://reedysrigs.github.io/reedys-big-tides/docs       json 200  png 129365 bytes   <-- USABLE
+  https://reedysrigs.github.io/reedys-big-tides/docs       json 200  png 119959 bytes   <-- USABLE
   https://reedysrigs.github.io/reedys-big-tides            json 404  png 9379 bytes
   https://reedysrigs.github.io/reedys-sst/docs             json 404  png 9379 bytes
 
